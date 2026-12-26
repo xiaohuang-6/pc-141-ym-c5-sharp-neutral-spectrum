@@ -1,0 +1,11 @@
+{"event": "spec_fetch", "block": "YM-C5", "source": "openrsi.foundation/openrsi-physics/data/yangmills.json", "status": "open"}
+{"event": "prior_art_audit", "issues": [4208, 4684, 6476, 7222, 7939], "author_prior_ym_c5": false, "status": "ok"}
+{"event": "primary_sources_verified", "sources": ["arXiv:2509.03513v2", "arXiv:1803.01950", "arXiv:2204.12737", "doi:10.1007/BF01210746"], "typo_caught": "arXiv:2509.03513v2 Eq.(FT) first equality line 435", "status": "ok"}
+{"event": "theorem2_c_plaq", "old": 55, "new_b_ge_1": 21, "new_b_ge_21": 19, "new_b_ge_1e6": 17, "method": "Gibbs variational I_G(6b) vs I_G(lam*b) with Z_3 Chebyshev positivity", "status": "certified"}
+{"event": "theorem2_cramer_rao", "old_denom": "800b", "new_denom": "9b+2", "casimir_sum": "4/9", "applies_all_b_gt_0": true, "status": "certified"}
+{"event": "theorem2_c_rect", "old": 350000, "new_b_ge_21": 75000, "new_b_ge_1e6": 32000, "c_sort": "25/4", "C_1": 7500, "C_2": 200000000, "status": "certified"}
+{"event": "theorem1_amgm_slab", "kappa_t": 21000, "m_layers": 2, "p_ramp": 16, "C_D": 6276, "C_J": 101962, "delta_inv": 6500, "status": "certified"}
+{"event": "theorem1_cp2_nets", "M_plus": 1199, "M_minus": 6664, "eta_plus_gt": "2^-44", "eta_minus_gt": "2^-48", "A_gen": ["2^68", "2^72"], "A_dyad": ["2^67", "2^71"], "grids": {"dyadic": [6, 3, 2], "general": [8, 3, 2]}, "status": "certified"}
+{"event": "theorem3_c_dichotomy", "completes_caveat": "#7939", "projectors": {"Q": 2, "Q_plus": 1, "Q_minus_broken": 1, "Q_minus_inv": 0}, "status": "certified"}
+{"event": "theorem4_peter_weyl_stieltjes", "bound": "c_(p,q)(b) >= (b/2)^(p+q)/(p!q!) > 0", "stieltjes_monotone": true, "status": "certified"}
+{"event": "verifier_run", "checks": 13, "tamper_rejected": "16/16", "zero_float": true, "status": "ALL_CHECKS_PASSED"}

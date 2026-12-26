@@ -1,0 +1,14 @@
+[OK] Check 1: SU(3) C_plaq <= 21/b (b>=1), 19/b (b>=21), 17/b (b>=10^6)
+[OK] Check 2: Exact Cramer-Rao Casimir perimeter bound -log|w_b(m,n)| >= (m+n)/(9b+2) (all b>0), 4/9 exact
+[OK] Check 3: C^1 p_{1/2} Bernstein certified (C_alpha=9, C_gp_mat=32, b>=10^6) & p_rat (C_alpha=21, C_gp_mat=72, b>=21)
+[OK] Check 4: c_sort < 25/4, C_rect <= 32000 (b>=10^6) / 75000 (b>=21), C_1=7500, C_2=200000000
+[OK] Check 5: Traceless ||H||_op <= sqrt(2/3)||H||_HS, C-even G_+=(lam3-lam1)/sqrt(2), C-odd G_-=lam2 verified
+[OK] Check 6: C_D=6276, kappa_t=21000, C_J=101962, delta=1/6500, M_+=1199, M_-=6664
+[OK] Check 7: A_gen=2^68/2^72, A_dyad=2^67/2^71, eta>2^-44/2^-48, resp<=1/400
+[OK] Check 8: Combinatorial geometry R=[16, 17, 18, 24, 32], grids (6R,3R,2R) dyad / (8R,3R,2R) gen verified
+[OK] Check 9: Theorem 3 C-dichotomy projectors (Q_+=1, Q_-=1 broken vs 0 inv) & Furry counterexample verified
+[OK] Check 10: Theorem 4 SU(3) Peter-Weyl c_(p,q)(b) >= (b/2)^(p+q)/(p!q!) > 0 & Stieltjes ratio monotonicity verified
+[OK] Check 11: Strict quantitative dominance over #4684, #6476, and #7222 verified
+[OK] Check 12: Negative controls & tamper checks rejected 16/16
+[OK] Check 13: data/summary.json & manifest.json SHA-256 verified
+ALL_CHECKS_PASSED

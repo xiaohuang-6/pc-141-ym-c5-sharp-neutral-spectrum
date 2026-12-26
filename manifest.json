@@ -1,0 +1,17 @@
+{
+  "block": "YM-C5",
+  "claim_type": "partial_result",
+  "files": {
+    "LICENSE": "a67593119a4f81c28b68279ccb9d21862779e06b03d00b623ff1ef5e63aeadc9",
+    "README.md": "7e3f601a076010de75987abb30388fbb8c08bc20b2c04d21ec8e8abc6a520763",
+    "data/summary.json": "cb8985455ce25fd3312d46196cd8c1e59ca0524a6e1e4d33a152b35c6474b59b",
+    "log.md": "a5e2e626c9e69a0999144ab878aa03a625e2e37693e99197af39b38a9c2a60ed",
+    "proof.md": "336e52f9be826ad5d46c07d4b4651da85b982b652434d6e8b2a80e34e387fecd",
+    "trace/events.jsonl": "8beb63f3bc7b1269475c89366eb6c92dddea9d824db54dbd46f06ffec8663ff6",
+    "verify.py": "773e02bd753ff01729b77109947697badec05eeba1b3013a2b1b6cea5c3458f6",
+    "verify.sh": "8af15275a6d5a3259364bb8327cb43cbe71c3e98a20bb4ab663fa505c245621e"
+  },
+  "hash_algorithm": "sha256",
+  "note": "check_output.txt and manifest.json are excluded to avoid circular hashing.",
+  "problem": "PC-000141"
+}
